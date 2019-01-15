@@ -5,9 +5,7 @@
 Скачать игру можно по ссылке: https://github.com/SaPeUlDi/Grumpy-Three-Friends/releases
 Для запуска игры необходимо:
 * Чтобы все файлы находились в одной папке (Рисунок 1)
-
 ![Рисунок 1](https://github.com/SaPeUlDi/Grumpy-Three-Friends/blob/master/Images%20for%20manual/1.png)
-
 Рис 1 – Файлы, необходимые для запуска игры
 
 Чтобы запустить игру, нужно дважды щелкнуть по ярлыку программы Grumpy-Three-Friends.exe с логотипом.
